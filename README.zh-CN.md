@@ -81,7 +81,7 @@ LLM Wiki for Codex 是一个本地 Codex skill，用来把零散资料整理成�
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/<你的账号>/llm-wiki-codex.git
+git clone https://github.com/PangJiangShuan/llm-wiki-codex.git
 cd llm-wiki-codex
 ```
 

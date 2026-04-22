@@ -81,7 +81,7 @@ Development validation additionally needs:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-account>/llm-wiki-codex.git
+git clone https://github.com/PangJiangShuan/llm-wiki-codex.git
 cd llm-wiki-codex
 ```
 
