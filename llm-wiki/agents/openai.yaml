@@ -1,0 +1,6 @@
+interface:
+  display_name: "LLM Wiki"
+  short_description: "Build a durable wiki and write expert paper deep dives"
+  default_prompt: "Use $llm-wiki to build, ingest, compile, query, or lint a markdown or Obsidian wiki, or ask for a paper/article to be read closely as an expert report saved under deep-dives. All newly written wiki content should follow the user's preferred language by default. Chinese examples: 用 $llm-wiki 帮我整理知识库；把这篇文章做成中文精读报告。"
+policy:
+  allow_implicit_invocation: true
